@@ -1,0 +1,2 @@
+_**# ## ## ### BIG RUSSIAN CAT**_
+![BIG FLOPPA](https://sun9-47.userapi.com/impg/5sl80rENj9JelEkkuC5qGlgJhm1IVT4FYfxsug/0F9ogNK4drc.jpg?size=1400x994&quality=96&sign=612a7502defe8ad571ca964f3d152333&type=album)
